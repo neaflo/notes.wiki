@@ -1,1 +1,4 @@
 Nice that it has MediaWiki format - how can I import a mediawiki site?
+
+== SaaS projects ==
+# [[Principles, vision and goals]] - everything on why I must continue taking these challenges.
